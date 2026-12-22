@@ -1,0 +1,315 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Reply For You ❤️</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Georgia', serif;
+    background: #fff0f3;
+    color: #593b46;
+    text-align: center;
+}
+
+section {
+    min-height: 100vh;
+    padding: 80px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero {
+    background: linear-gradient(135deg, #ffe0e8, #fff5f7);
+}
+
+.small {
+    letter-spacing: 4px;
+    font-size: 12px;
+    margin-bottom: 25px;
+    color: #a66b7c;
+}
+
+h1 {
+    font-size: clamp(38px, 8vw, 65px);
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+p {
+    font-size: 17px;
+    line-height: 1.9;
+    max-width: 600px;
+    margin: 12px auto;
+}
+
+.heart {
+    font-size: 45px;
+    margin: 25px;
+    animation: beat 1s infinite;
+}
+
+@keyframes beat {
+    50% { transform: scale(1.2); }
+}
+
+button {
+    background: #c8758c;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 30px;
+    font-size: 15px;
+    cursor: pointer;
+    margin-top: 25px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #a95270;
+    transform: scale(1.05);
+}
+
+.letter {
+    background: #fff9fa;
+}
+
+.card {
+    background: white;
+    max-width: 650px;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 8px 30px #dbaab544;
+}
+
+.wishes {
+    background: #ffe8ee;
+}
+
+.final {
+    background: linear-gradient(135deg, #fff1f4, #fbd6e1);
+}
+
+.hidden {
+    display: none;
+    margin-top: 25px;
+    animation: appear 1s ease;
+}
+
+@keyframes appear {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+footer {
+    padding: 25px;
+    font-size: 12px;
+    letter-spacing: 2px;
+    background: #f9dce5;
+}
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+    <div class="small">A LITTLE SOMETHING FOR YOU</div>
+
+    <h1>A Reply For You my sweethearted jaanu ❤️</h1>
+
+    <p>Well, looks like someone deserves a reply.</p>
+
+    <div class="heart">♡</div>
+
+    <button onclick="document.getElementById('letter').scrollIntoView()">
+        Open your reply ♡
+    </button>
+
+    <p style="margin-top:60px;">SCROLL DOWN ↓</p>
+</section>
+
+<section class="letter" id="letter">
+    <div class="small">A VERY IMPORTANT REPLY (very serious) </div>
+
+    <div class="card">
+        <h2>Dear Jaan,</h2>
+
+        <p>
+            First of all, THANK YOU SO MUCH!! ❤️
+        </p>
+
+        <p>
+            I honestly wasn't expecting something like this.
+            You really took your time to make something so special,
+            and I genuinely appreciate it. 
+        </p>
+
+        <p>
+            atp idk even what to say to my beautiful jaan 
+            but just know that your efforts mean a lot to me
+        </p>
+
+        <p>
+            And yes, I read the entire thing.
+            Unfortunately, your roasting skills still need improvement. 
+            (they were good genuinely😭)
+        </p>
+
+        <p>
+            But seriously, thank you for making my day special.
+        </p>
+
+        <p><b>With love, Haseeb ♡</b></p>
+    </div>
+</section>
+
+<section class="wishes">
+    <div class="small">SOMETHING I WANT YOU TO KNOW</div>
+
+    <h2>One thing...</h2>
+
+    <p>
+        People like you make ordinary moments memorable.
+        Never underestimate how much your little efforts
+        can mean to someone.
+    </p>
+
+    <div class="heart">❤️</div>
+
+    <button onclick="document.getElementById('secret').style.display='block'">
+        There's something else...
+    </button>
+
+    <div class="hidden" id="secret">
+        <h2>YOU'RE SPECIAL! 😭❤️</h2>
+        <p>
+            And don't let that big head of yours forget it.
+            Thank you for everything!
+        </p>
+    </div>
+</section>
+
+  
+<!-- URDU POETRY SECTION -->
+
+<section class="urdu-poetry">
+
+    <div class="small">A FEW WORDS FROM THE HEART FROM THIS OLD MAN</div>
+
+    <h2>چند الفاظ تمہارے لیے ♡</h2>
+
+    <div class="poetry-card">
+
+       <p class="urdu">
+    بوڑھا نہیں ہوں بس تھوڑا عمر رسیدہ ہوں...
+    <br>
+    بوڑھا نہیں ہوں بس تھوڑا عمر رسیدہ ہوں...
+    <br><br>
+    آدمی پیچیدہ ہوں تو کیا ہوا،
+    <br>
+    محبت میں ندیدہ ہوں۔
+</p>
+
+        <div class="heart">♡</div>
+
+        <p class="urdu-signature">
+            صرف تمہارے لیے ❤️
+        </p>
+
+    </div>
+
+</section>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu&display=swap');
+
+.urdu-poetry {
+    min-height: 100vh;
+    padding: 80px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: #fff0f3;
+}
+
+.urdu-poetry h2 {
+    font-family: 'Noto Nastaliq Urdu', serif;
+    margin: 25px 0;
+    font-size: 30px;
+}
+
+.poetry-card {
+    background: white;
+    padding: 35px 25px;
+    max-width: 650px;
+    width: 100%;
+    border-radius: 20px;
+    box-shadow: 0 8px 30px #dbaab544;
+    animation: appear 1.5s ease;
+}
+
+.urdu {
+    font-family: 'Noto Nastaliq Urdu', serif;
+    font-size: 23px;
+    line-height: 2.5;
+    direction: rtl;
+    color: #754456;
+}
+
+.urdu-signature {
+    font-family: 'Noto Nastaliq Urdu', serif;
+    font-size: 19px;
+    direction: rtl;
+    color: #c8758c;
+}
+</style>
+
+
+<section class="final">
+    <div class="small">WAIT, ONE LAST THING</div>
+
+    <h2>Before you leave...</h2>
+
+    <p>
+        I hope we continue making memories,
+        laughing at stupid things, and annoying each other.
+    </p>
+
+    <button onclick="document.getElementById('finalMessage').style.display='block'">
+        One last message ♡
+    </button>
+
+    <div class="hidden" id="finalMessage">
+        <h2>THANK YOU, JAANNN! ❤️</h2>
+        <p>
+            You're appreciated more than you know.
+        </p>
+        <p>Stay the way you are and I hope that ur parents see ur childs with Erhmm... Erhmm... (sab kuch hi boldun yahn pe paglu) ♡</p>
+        <div class="heart">💗</div>
+    </div>
+</section>
+
+<footer>
+    MADE WITH LOVE ♡ <br><br>
+    A LITTLE REPLY FROM HASEEB
+</footer>
+
+</body>
+</html>
